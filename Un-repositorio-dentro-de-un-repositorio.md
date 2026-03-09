@@ -1,0 +1,1 @@
+La función wiki de GitHub implica la creación de un repositorio Git secundario bajo un repositorio específico. Todo el contenido de la wiki se almacena en este repositorio Git, lo que le permite mantener su historial de cambios.
